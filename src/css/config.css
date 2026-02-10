@@ -1,0 +1,129 @@
+/* 設定画面のスタイル */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+  background-color: #f5f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+.config-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 15px;
+}
+
+.config-section {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 16px 24px 24px 24px;
+}
+
+.config-title {
+  margin: 0 0 30px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #333333;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 15px;
+}
+
+.config-field {
+  margin-bottom: 20px;
+}
+
+.config-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 8px;
+}
+
+.config-required {
+  color: #e74c3c;
+  margin-right: 5px;
+  font-weight: bold;
+}
+
+.config-select {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #333333;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  box-sizing: border-box;
+}
+
+.config-select:hover {
+  border-color: #3498db;
+}
+
+.config-select:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.config-help {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #666666;
+  line-height: 1.5;
+}
+
+.config-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+  margin-bottom: 24px;
+}
+
+.config-button {
+  padding: 12px 30px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.config-button-save {
+  background-color: #3498db;
+  color: #ffffff;
+}
+
+.config-button-save:hover {
+  background-color: #2980b9;
+}
+
+.config-button-save:active {
+  background-color: #21618c;
+}
+
+.config-button-cancel {
+  background-color: #95a5a6;
+  color: #ffffff;
+}
+
+.config-button-cancel:hover {
+  background-color: #7f8c8d;
+}
+
+.config-button-cancel:active {
+  background-color: #6c7a7b;
+}
+
+.config-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  font-size: 16px;
+  color: #666666;
+}

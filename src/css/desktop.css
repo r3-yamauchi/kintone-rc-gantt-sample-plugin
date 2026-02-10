@@ -1,0 +1,90 @@
+/* ガントチャートコンテナ */
+#gantt-chart-wrapper {
+  width: 100%;
+  margin: 20px 0;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.gantt-chart-container {
+  width: 100%;
+  height: 500px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* 読み込み中 */
+.gantt-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  font-size: 16px;
+  color: #666666;
+}
+
+/* エラー表示 */
+.gantt-error {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  font-size: 16px;
+  color: #e74c3c;
+  padding: 20px;
+  text-align: center;
+}
+
+/* 空の状態 */
+.gantt-empty {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  font-size: 16px;
+  color: #999999;
+}
+
+/* rc-ganttのスタイル調整 */
+.gantt-chart-container .rc-gantt {
+  width: 100%;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* テーブルスタイル */
+.gantt-chart-container .rc-gantt-table {
+  border: 1px solid #e0e0e0;
+}
+
+.gantt-chart-container .rc-gantt-table-header {
+  background-color: #f5f5f5;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.gantt-chart-container .rc-gantt-table-body-cell {
+  padding: 8px 12px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+  color: #333;
+}
+
+.gantt-chart-container .rc-gantt-bar {
+  border-radius: 4px;
+}
+
+/* グリッドライン */
+.gantt-chart-container .rc-gantt-grid-line {
+  stroke: #e0e0e0;
+}
+
+/* 週末（土日）の背景色 */
+/* タイムライン（ヘッダー）部分 */
+.gantt-chart-container .gantt-time-axis-minor.weekends {
+  background-color: rgba(0, 0, 0, 0.08) !important;
+}
+
+/* グリッド（タスク表示領域）の週末背景 - SVG rect要素 */
+/* opacityは動的に設定されます（GanttChart.tsxで制御） */

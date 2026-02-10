@@ -1,0 +1,41 @@
+{
+  "manifest_version": 1,
+  "version": 1,
+  "type": "APP",
+  "desktop": {
+    "js": [
+      "js/desktop.js"
+    ],
+    "css": [
+      "css/desktop.css"
+    ]
+  },
+  "mobile": {
+    "js": [],
+    "css": []
+  },
+  "icon": "image/icon.png",
+  "config": {
+    "html": "html/config.html",
+    "js": [
+      "js/config.js"
+    ],
+    "css": [
+      "css/51-modern-default.css",
+      "css/config.css"
+    ],
+    "required_params": ["taskNameField", "startDateField", "endDateField"]
+  },
+  "homepage_url": {
+    "ja": "https://yamauchi.win",
+    "en": "https://yamauchi.win"
+  },
+  "name": {
+    "ja": "ガントチャート(rc-gantt)",
+    "en": "Gantt Chart (rc-gantt)"
+  },
+  "description": {
+    "ja": "kintoneのレコード一覧画面に rc-gantt を用いてガントチャートを表示します",
+    "en": "Plugin to display Gantt chart on kintone record list view"
+  }
+}
